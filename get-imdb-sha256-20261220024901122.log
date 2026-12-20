@@ -1,0 +1,42 @@
+2026-12-20 02:49:01,122 - INFO - ===================START===================
+2026-12-20 02:49:01,122 - INFO - ====== WebDriver manager ======
+2026-12-20 02:49:02,870 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-20 02:49:02,915 - INFO - There is no [linux64] chromedriver "159.0.8154.112" for browser google-chrome "159.0.8154" in cache
+2026-12-20 02:49:02,956 - INFO - There is no [linux64] chromedriver "159.0.8154.112" for browser google-chrome "159.0.8154" in cache
+2026-12-20 02:49:02,956 - INFO - Get LATEST chromedriver version for google-chrome
+2026-12-20 02:49:03,075 - INFO - WebDriver version 159.0.8154.112 selected
+2026-12-20 02:49:03,081 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
+2026-12-20 02:49:03,081 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chromedriver-linux64.zip
+2026-12-20 02:49:03,183 - INFO - Driver downloading response is 200
+2026-12-20 02:49:03,457 - INFO - Driver has been saved in cache [/home/runner/.wdm/drivers/chromedriver/linux64/159.0.8154.112]
+2026-12-20 02:49:03,460 - INFO - chrome_driver_path: /home/runner/.wdm/drivers/chromedriver/linux64/159.0.8154.112/chromedriver-linux64/chromedriver
+2026-12-20 02:49:08,922 - INFO - Removing log file: get-imdb-sha256-20261210120022718.log
+2026-12-20 02:49:08,923 - INFO - Chrome Browser Version: 159.0.8154.58
+2026-12-20 02:49:08,923 - INFO - ChromeDriver Version: 159.0.8154.112 (320e043c27115e490236803d38a3bac84239eff5-refs/branch-heads/8154@{#3434})
+2026-12-20 02:49:08,923 - INFO - Current URL: https://www.imdb.com/search/title/
+2026-12-20 02:49:08,923 - INFO - Keyword: Shrek
+2026-12-20 02:49:35,005 - ERROR - An error occurred: Message: 
+Stacktrace:
+#0 0x5637445fbeaa <unknown>
+#1 0x563743e3fb15 <unknown>
+#2 0x563743e82141 <unknown>
+#3 0x563743e82341 <unknown>
+#4 0x563743ebf474 <unknown>
+#5 0x563743ebdae3 <unknown>
+#6 0x563743ebd2f9 <unknown>
+#7 0x563743e78ec7 <unknown>
+#8 0x563743e781df <unknown>
+#9 0x563743e78cb1 <unknown>
+#10 0x5637445b647c <unknown>
+#11 0x5637445be5fb <unknown>
+#12 0x5637445a7968 <unknown>
+#13 0x5637445bf22e <unknown>
+#14 0x56374458f8e9 <unknown>
+#15 0x5637445e6758 <unknown>
+#16 0x5637445e68f9 <unknown>
+#17 0x5637445fa53e <unknown>
+#18 0x7f7b0ecabf2b <unknown>
+#19 0x7f7b0ed3f65c <unknown>
+
+2026-12-20 02:49:35,086 - INFO - Failed to retrieve SHA-256 hash.
+2026-12-20 02:49:35,086 - INFO - ====================END====================
